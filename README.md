@@ -46,7 +46,7 @@ Welcome to my GitHub profile! I'm an aspiring Data Analyst passionate about work
 ## 🤝 Connect With Me
 
 - **GitHub:** [MurliSharma148](https://github.com/MurliSharma148)
-- **LinkedIn:** (https://www.linkedin.com/in/murlisharma7781/) .
+- **LinkedIn:** https://www.linkedin.com/in/murlisharma7781/ .
 
 ---
 
