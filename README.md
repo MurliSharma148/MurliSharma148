@@ -1,16 +1,53 @@
-## Hi there 👋
+# Hi, I'm Murli Sharma 👋
 
-<!--
-**MurliSharma148/MurliSharma148** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Data Analyst | Advanced Excel | Data Visualization
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm an aspiring Data Analyst passionate about working with data, creating meaningful reports, and transforming raw data into useful insights.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👨‍💻 About Me
+
+- 🎓 Pursued Data Analyst training at GRRAS Solutions Limited.
+- 📊 Completed Advanced Excel training.
+- 📈 Interested in Excel dashboards, reporting, and data visualization.
+- 🌱 Currently building my practical data analysis skills.
+- 🎯 My goal is to become a professional Data Analyst.
+
+## 🛠️ Skills
+
+- Microsoft Excel (Advanced)
+- Excel Dashboards
+- Data Cleaning
+- Data Analysis
+- Data Visualization
+- Excel Reporting
+
+## 📂 Projects
+
+### Excel Dashboards and Reports
+- Creating interactive Excel dashboards.
+- Working with data analysis and reporting.
+- Practicing advanced Excel formulas and functions.
+
+## 🎓 Education
+
+- **Data Analyst Course:** GRRAS Solutions Limited
+- **Graduation:** Jodhpur
+- **Class 12:** Swami Vivekanand Government Model School, Degana (2023)
+
+## 📚 Currently Learning
+
+- SQL
+- Python
+- Power BI
+- Statistics
+- Tableau
+- Machine Learning
+
+## 🤝 Connect With Me
+
+- **GitHub:** [MurliSharma148](https://github.com/MurliSharma148)
+- **LinkedIn:** (https://www.linkedin.com/in/murlisharma7781/) .
+
+---
+
+⭐ Thanks for visiting my profile!
