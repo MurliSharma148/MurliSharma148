@@ -31,7 +31,7 @@ Welcome to my GitHub profile! I'm an aspiring Data Analyst passionate about work
 ## 🎓 Education
 
 - **Data Analyst Course:** GRRAS Solutions Limited
-- **Graduation:** Jodhpur
+- **Graduation:** Aishwarya College of Education ,jodhpur (Affilated by JNVU ,jodhpur)
 - **Class 12:** Swami Vivekanand Government Model School, Degana (2023)
 
 ## 📚 Currently Learning
